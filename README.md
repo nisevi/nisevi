@@ -26,4 +26,4 @@ Lately I've been focused on deploying LLMs and AI systems to production.
 
 ## Contact
 
-📫 [nicolas.s.vidal@gmail.com](mailto:nicolas.s.vidal@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/nisevi/) · 📫 [nicolas.s.vidal@gmail.com](mailto:nicolas.s.vidal@gmail.com)
