@@ -3,7 +3,6 @@
 Software engineer from Argentina. I build backends, web and mobile products, and the cloud infrastructure and CI/CD that ship them.
 Lately I've been focused on deploying LLMs and AI systems to production.
 
-- 🛰️ Currently at [**Insight Delta**](https://insight-delta.com), a data science company.
 - 🎓 Recently finished a postgraduate program on generative AI infrastructure in the cloud.
 - 💬 Ask me about Ruby, Python, AWS/GCP, Kubernetes, infrastructure as code and CI/CD pipelines.
 
